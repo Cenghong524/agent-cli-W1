@@ -59,7 +59,7 @@ def _format(items: list[dict]) -> str:
     for i, x in enumerate(items, 1):
         lines.append(
             f"{i}. {x.get('title', '')}\n"
-            f"   {x.get('body', '')[:120]}\n"
+            f"   {x.get('body', '')[:200]}\n"
             f"   来源: {x.get('url') or x.get('href', '')}"
         )
     return "\n".join(lines)
